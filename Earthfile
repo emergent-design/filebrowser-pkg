@@ -21,10 +21,11 @@ package:
 
 	COPY --dir package .
 
-	RUN curl -Ls "https://github.com/gtsteffaniak/filebrowser/releases/download/v${FILEBROWSER_VERSION}/linux-${TARGETARCH}-filebrowser.tar.gz" | tar -xz -C .
+	RUN curl -Ls "https://github.com/gtsteffaniak/filebrowser/releases/download/v${FILEBROWSER_VERSION}/linux-filebrowser-${TARGETARCH}.tar.gz" | tar -xz -C .
 	RUN mv linux-${TARGETARCH}/filebrowser package/filebrowser-quantum
 	# RUN curl -so package/filebrowser-quantum -L "https://github.com/gtsteffaniak/filebrowser/releases/download/v${FILEBROWSER_VERSION}/linux-${TARGETARCH}-filebrowser"
 	# RUN chmod +x package/filebrowser-quantum
+	#https://github.com/gtsteffaniak/filebrowser/releases/download/v2.2.1-beta/linux-filebrowser-amd64.tar.gz
 
 	ARG DOWNSTREAM=1
 	RUN cd package \
