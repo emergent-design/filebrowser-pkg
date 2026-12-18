@@ -1,8 +1,8 @@
 on: [push]
 
 env:
-  FILEBROWSER_VERSION: 2.2.0-beta
-  DOWNSTREAM: 2
+  FILEBROWSER_VERSION: 2.2.1-beta
+  DOWNSTREAM: 1
 
 jobs:
   package:
